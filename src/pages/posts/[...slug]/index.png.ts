@@ -28,19 +28,38 @@ export const GET: APIRoute = async ({ props, url }) => {
     return new Response(null, { status: 404, statusText: "Not found" });
   }
 
-  const fonts = fontData["--font-google-sans-code"];
-  const regularFontPath = getFontPathByWeight(fonts, 400);
-  const boldFontPath = getFontPathByWeight(fonts, 700);
+  const robotoFonts = fontData["--font-roboto"];
+  const merriweatherFonts = fontData["--font-merriweather"];
+  const regularRobotoPath = getFontPathByWeight(robotoFonts, 400);
+  const boldRobotoPath = getFontPathByWeight(robotoFonts, 700);
+  const regularMerriweatherPath = getFontPathByWeight(merriweatherFonts, 400);
+  const boldMerriweatherPath = getFontPathByWeight(merriweatherFonts, 700);
 
-  if (regularFontPath === undefined || boldFontPath === undefined) {
+  if (
+    regularRobotoPath === undefined ||
+    boldRobotoPath === undefined ||
+    regularMerriweatherPath === undefined ||
+    boldMerriweatherPath === undefined
+  ) {
     throw new Error("Cannot find the font path.");
   }
 
-  const [regularData, boldData] = await Promise.all([
-    fetch(experimental_getFontFileURL(regularFontPath, url)).then(res =>
+  const [
+    regularRobotoData,
+    boldRobotoData,
+    regularMerriweatherData,
+    boldMerriweatherData,
+  ] = await Promise.all([
+    fetch(experimental_getFontFileURL(regularRobotoPath, url)).then(res =>
       res.arrayBuffer()
     ),
-    fetch(experimental_getFontFileURL(boldFontPath, url)).then(res =>
+    fetch(experimental_getFontFileURL(boldRobotoPath, url)).then(res =>
+      res.arrayBuffer()
+    ),
+    fetch(experimental_getFontFileURL(regularMerriweatherPath, url)).then(res =>
+      res.arrayBuffer()
+    ),
+    fetch(experimental_getFontFileURL(boldMerriweatherPath, url)).then(res =>
       res.arrayBuffer()
     ),
   ]);
@@ -112,6 +131,7 @@ export const GET: APIRoute = async ({ props, url }) => {
                         style: {
                           fontSize: 72,
                           fontWeight: "bold",
+                          fontFamily: "Merriweather",
                           margin: "17px 0 0",
                           maxHeight: "80%",
                           overflow: "hidden",
@@ -172,14 +192,26 @@ export const GET: APIRoute = async ({ props, url }) => {
       embedFont: true,
       fonts: [
         {
-          name: "Google Sans Code",
-          data: regularData,
+          name: "Roboto",
+          data: regularRobotoData,
           weight: 400,
           style: "normal",
         },
         {
-          name: "Google Sans Code",
-          data: boldData,
+          name: "Roboto",
+          data: boldRobotoData,
+          weight: 700,
+          style: "normal",
+        },
+        {
+          name: "Merriweather",
+          data: regularMerriweatherData,
+          weight: 400,
+          style: "normal",
+        },
+        {
+          name: "Merriweather",
+          data: boldMerriweatherData,
           weight: 700,
           style: "normal",
         },

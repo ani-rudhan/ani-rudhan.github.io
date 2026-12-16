@@ -6,6 +6,15 @@
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
 @layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+
   * {
     @apply border-border outline-accent/75;
     scrollbar-width: auto;
