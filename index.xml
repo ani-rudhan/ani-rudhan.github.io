@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Anirudhan Madhavan</title>
+      <link>https://ani-rudhan.github.io</link>
+      <description>Last 10 notes on Anirudhan Madhavan</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>About Me</title>
+    <link>https://ani-rudhan.github.io/</link>
+    <guid>https://ani-rudhan.github.io/</guid>
+    <description><![CDATA[ Technical log of Systems Engineer interested in Robotics, Hardware and Firmware ]]></description>
+    <pubDate>Tue, 22 Dec 2026 16:08:31 GMT</pubDate>
+  </item><item>
+    <title>cpp</title>
+    <link>https://ani-rudhan.github.io/cpp/</link>
+    <guid>https://ani-rudhan.github.io/cpp/</guid>
+    <description><![CDATA[ Technical writing from Signal to Shell. ]]></description>
+    <pubDate>Tue, 22 Dec 2026 08:40:38 GMT</pubDate>
+  </item><item>
+    <title>cryptopals</title>
+    <link>https://ani-rudhan.github.io/cryptopals/</link>
+    <guid>https://ani-rudhan.github.io/cryptopals/</guid>
+    <description><![CDATA[ Technical writing from Signal to Shell. ]]></description>
+    <pubDate>Tue, 22 Dec 2026 08:40:38 GMT</pubDate>
+  </item><item>
+    <title>Understanding Memory Allocators</title>
+    <link>https://ani-rudhan.github.io/cpp/understanding-memory-allocators</link>
+    <guid>https://ani-rudhan.github.io/cpp/understanding-memory-allocators</guid>
+    <description><![CDATA[ Memory allocators help us prevent fragmentation and boost the performance of our C++ application. ]]></description>
+    <pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Breaking Repeating Key XOR encryption</title>
+    <link>https://ani-rudhan.github.io/cryptopals/breaking-repeating-key-xor-encryption</link>
+    <guid>https://ani-rudhan.github.io/cryptopals/breaking-repeating-key-xor-encryption</guid>
+    <description><![CDATA[ Learn how to break repeating-key XOR using Hamming distance, frequency analysis, and chi-squared scoring to recover the secret key. ]]></description>
+    <pubDate>Sat, 21 Mar 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Breaking Single Byte XOR encryption</title>
+    <link>https://ani-rudhan.github.io/cryptopals/breaking-single-byte-xor-encryption</link>
+    <guid>https://ani-rudhan.github.io/cryptopals/breaking-single-byte-xor-encryption</guid>
+    <description><![CDATA[ Learn to crack XOR encryption using frequency analysis and the Chi-Square statistic to identify English plaintext automatically ]]></description>
+    <pubDate>Fri, 20 Mar 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>From Encodings to XOR: Building the Foundations of Cryptography</title>
+    <link>https://ani-rudhan.github.io/cryptopals/transforms-and-fixed-xor</link>
+    <guid>https://ani-rudhan.github.io/cryptopals/transforms-and-fixed-xor</guid>
+    <description><![CDATA[ Walk through the first two Cryptopals challenges in C++: converting hex to base64 using raw byte decoding, and implementing fixed-length XOR on byte ]]></description>
+    <pubDate>Sat, 14 Mar 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Base64 Encoding and Decoding</title>
+    <link>https://ani-rudhan.github.io/cryptopals/base64-transforms</link>
+    <guid>https://ani-rudhan.github.io/cryptopals/base64-transforms</guid>
+    <description><![CDATA[ How base64 compresses representation overhead, why padding matters, and how a lookup-table decoder is the right foundation for cryptographic pipelines ]]></description>
+    <pubDate>Fri, 13 Mar 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Binary Encodings: From Bits to Bytes</title>
+    <link>https://ani-rudhan.github.io/cryptopals/binary-encodings</link>
+    <guid>https://ani-rudhan.github.io/cryptopals/binary-encodings</guid>
+    <description><![CDATA[ Struggling with binary data? Explore why Base64 is essential for transmission and why concatenated decimals fail in data parsing. ]]></description>
+    <pubDate>Fri, 13 Mar 2026 00:00:00 GMT</pubDate>
+  </item><item>
+    <title>Hex Encoding and Decoding</title>
+    <link>https://ani-rudhan.github.io/cryptopals/hex-transforms</link>
+    <guid>https://ani-rudhan.github.io/cryptopals/hex-transforms</guid>
+    <description><![CDATA[ Learn how hex encoding works at the byte level and how to implement a correct hex encoder, decoder in C++ for Cryptopals ]]></description>
+    <pubDate>Fri, 13 Mar 2026 00:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
